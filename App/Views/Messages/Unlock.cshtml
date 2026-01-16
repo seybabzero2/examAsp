@@ -1,0 +1,35 @@
+﻿@model Guid
+<section style="display: flex; justify-content: center; padding: 2rem;">
+    <div class="glass-card" style="width: 100%; max-width: 60rem;">
+        <div id="lockSection">
+            <h3 style="font-size: 3.2rem; margin-bottom: 2rem; font-weight: 700;">
+                🔐 Доступ обмежено
+            </h3>
+            <p style="font-size: 1.6rem; margin-bottom: 2rem; color: #ccc;">
+                Це повідомлення буде знищене одразу після перегляду.
+            </p>
+            <input type="password" id="p" class="form-control" placeholder="Введіть ключ доступу">
+            <button onclick="viewSecret()" class="btn" style="width: 100%;">
+                Розблокувати
+            </button>
+        </div>
+
+        <div id="viewSection" style="display:none;">
+            <h3 style="font-size: 2.2rem; color: var(--main-color); margin-bottom: 1.5rem;">
+                Розшифрований вміст:
+            </h3>
+            <div id="content"
+                 style="background: rgba(0,0,0,0.2); padding: 2rem; border-radius: 1rem;
+                        font-size: 1.6rem; line-height: 1.6; white-space: pre-wrap;">
+            </div>
+            <p style="margin-top: 2rem; color: #ff6b6b; font-size: 1.2rem;">
+                ⚠️ Дані остаточно видалені з сервера.
+            </p>
+            <a href="/" class="btn"
+               style="margin-top: 2rem; background: var(--second-bg-color);
+                      color: white; box-shadow: none;">
+                Повернутись на головну
+            </a>
+        </div>
+    </div>
+</section>
